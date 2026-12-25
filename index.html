@@ -442,6 +442,13 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
   .ul path,.chart .line{stroke-dashoffset:0!important;animation:none!important}
   .lift,.vids figure,.nav,.nav-in,.js .mbar{transition:none}
 }
+
+/* Mêmes fonds du haut en bas : jaune, blanc, papier */
+.price b{font-size:clamp(34px,3.6vw,42px)}.price span{font-size:15px}
+.grid-y .plus-d{color:#fff!important}.white .plus-d{color:var(--yellow)!important}
+#contact .lead,#contact .mail,#contact .mail a,#contact .reply{color:var(--ink)}
+#contact .phone{background:#fff}#stages .stack .slab.y{background:var(--blue);color:#fff}#stages .stack .slab.y p,#stages .stack .slab.y .kicker{color:#fff!important;opacity:1}
+footer{background-color:#fff!important;background-image:none!important;border-top:3px solid var(--ink)}
 </style>
 </head>
 <body>
@@ -486,7 +493,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <ul class="trust in d3"><li><svg><use href="#i-check"/></svg>Sans engagement</li><li><svg><use href="#i-check"/></svg>Facturé en fin de mois</li><li><svg><use href="#i-check"/></svg>Paris et Île-de-France</li></ul>
     </div>
 
-    <div class="float in d5"><p class="scrib" aria-hidden="true">Ce que vous voyez après chaque cours<svg viewBox="0 0 86 58"><path d="M4 6c26 2 52 14 66 40"/><path d="M58 40l12 8 3-14"/></svg></p><div class="slab price in d4"><b>25&nbsp;€</b><span>de l’heure</span></div><div class="slab app auto" role="region" aria-label="Exemple d’espace de suivi élève">
+    <div class="float in d5"><p class="scrib" aria-hidden="true">Ce que vous voyez après chaque cours<svg viewBox="0 0 86 58"><path d="M4 6c26 2 52 14 66 40"/><path d="M58 40l12 8 3-14"/></svg></p><div class="slab price in d4"><b>25&nbsp;€ <small>de l’heure</small></b><span>après crédit d’impôt immédiat</span></div><div class="slab app auto" role="region" aria-label="Exemple d’espace de suivi élève">
       <div class="app-bar"><div><b>Espace élève</b><span>1<sup>re</sup> · spécialité maths</span></div><span class="tag">Exemple</span></div>
       <div class="tabs" role="tablist" aria-label="Rubriques de l’espace de suivi">
         <button type="button" class="tab" role="tab" id="t-cr" aria-controls="p-cr" aria-selected="true">Compte rendu</button>
@@ -495,7 +502,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
         <button type="button" class="tab" role="tab" id="t-nt" aria-controls="p-nt" aria-selected="false" tabindex="-1">Notes</button>
       </div>
       <div class="panel" role="tabpanel" id="p-cr" aria-labelledby="t-cr">
-        <p class="ph">Séance du mardi 3 novembre</p>
+        <p class="ph">Séance du mardi 12 janvier</p>
         <p class="meta">2&nbsp;h · Chapitre 3 : dérivation</p>
         <div class="cr">
           <div class="vu"><b>Vu</b><span>Dérivée d’un produit <span class="math">(uv)′ = u′v + uv′</span>, nombre dérivé et tangente.</span></div>
@@ -507,9 +514,9 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
         <p class="ph">À faire avant la prochaine séance</p>
         <p class="meta">Mis à jour après chaque cours</p>
         <div class="hw">
-          <div><i>jeu.<strong>5</strong></i><span><b>Exercices 32 et 35</b><br>Tangentes : refaire la méthode vue en séance.</span></div>
-          <div><i>sam.<strong>7</strong></i><span><b>Fiche « dériver un produit »</b><br>La relire et l’appliquer sur 3 fonctions.</span></div>
-          <div><i>mar.<strong>10</strong></i><span><b>Contrôle en classe</b><br>Chapitre 3 en entier.</span></div>
+          <div><i>jeu.<strong>14</strong></i><span><b>Exercices 32 et 35</b><br>Tangentes : refaire la méthode vue en séance.</span></div>
+          <div><i>sam.<strong>16</strong></i><span><b>Fiche « dériver un produit »</b><br>La relire et l’appliquer sur 3 fonctions.</span></div>
+          <div><i>mar.<strong>19</strong></i><span><b>Contrôle en classe</b><br>Chapitre 3 en entier.</span></div>
         </div>
       </div>
       <div class="panel" role="tabpanel" id="p-sk" aria-labelledby="t-sk" hidden>
@@ -620,7 +627,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
   </div>
 </section>
 
-<section class="band grid-b" id="programme">
+<section class="band white" id="programme">
   <svg class="plus-d" style="--s:120px;right:5%;top:40px" aria-hidden="true"><use href="#i-plus"/></svg>
   <div class="wrap">
     <div class="head rv">
@@ -718,7 +725,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
   </div>
 </section>
 
-<section class="band grid-c" id="stages">
+<section class="band grid-y" id="stages">
   <svg class="plus-d" style="--s:110px;right:4%;top:36px" aria-hidden="true"><use href="#i-plus"/></svg>
   <div class="wrap">
     <div class="head rv">
@@ -755,7 +762,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
   </div>
 </section>
 
-<section class="band grid-y" id="defis">
+<section class="band grid-p" id="defis">
   <div class="wrap">
     <div class="head rv">
       <span class="kicker">Les défis Stud+</span>
@@ -791,7 +798,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
   </div>
 </section>
 
-<section class="band grid-b contact" id="contact">
+<section class="band grid-y contact" id="contact">
   <svg class="plus-d" style="--s:130px;right:4%;bottom:40px" aria-hidden="true"><use href="#i-plus"/></svg>
   <div class="wrap contact-grid">
     <div class="rv">
